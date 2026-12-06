@@ -1,0 +1,1821 @@
+# Copyright (C) 2026 orderable
+# This file is distributed under the same license as the orderable package.
+msgid ""
+msgstr ""
+"Project-Id-Version: orderable\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-05-08 15:29+0000\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;_e;_ex:1,2c;_n:1,2;_n_noop:1,2;_nx:1,2,4c;_nx_noop:1,2,3c;_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: orderable.php:134
+msgid "Orderable requires WooCommerce to be installed and activated."
+msgstr ""
+
+#. translators: %s - the minimum required Orderable Pro version.
+#: orderable.php:149
+msgid "Orderable Pro needs to be at least v%s for compatibility. Please update the Orderable Pro plugin."
+msgstr ""
+
+#: orderable.php:151
+msgid "Update now"
+msgstr ""
+
+#: inc/class-admin-notices.php:125
+msgid "Dismiss Notice"
+msgstr ""
+
+#: inc/class-ajax.php:278, inc/class-settings.php:409
+msgid "Country / State"
+msgstr ""
+
+#. translators: %1$s - number of orders.
+#: inc/class-ask-review.php:132
+msgid "You have processed %1$s+ orders with Orderable 🥳"
+msgstr ""
+
+#: inc/class-ask-review.php:136
+msgid "You have been using Orderable for a while. If you are enjoying Orderable, please help us by leaving a review on WordPress.org"
+msgstr ""
+
+#: inc/class-ask-review.php:139
+msgid "Rate Now"
+msgstr ""
+
+#: inc/class-ask-review.php:140
+msgid "Dismiss Forever"
+msgstr ""
+
+#: inc/class-assets.php:44
+msgid "Sorry, that product is out of stock."
+msgstr ""
+
+#: inc/class-assets.php:45
+msgid "Sorry, that product is unavailable."
+msgstr ""
+
+#: inc/class-assets.php:46
+msgid "Sorry, that combination does not exist."
+msgstr ""
+
+#: inc/class-assets.php:114
+msgid "Are you sure you want to remove these service hours?"
+msgstr ""
+
+#: inc/class-helpers.php:74, inc/modules/location/admin/meta-boxes/class-location-order-options-meta-box.php:295
+msgid "Available in Pro"
+msgstr ""
+
+#: inc/class-helpers.php:114
+msgid "Add New"
+msgstr ""
+
+#. translators: %s - singular post type name.
+#: inc/class-helpers.php:116
+msgid "Add New %s"
+msgstr ""
+
+#. translators: %s - singular post type name.
+#: inc/class-helpers.php:118
+msgid "New %s"
+msgstr ""
+
+#. translators: %s - singular post type name.
+#: inc/class-helpers.php:120
+msgid "Edit %s"
+msgstr ""
+
+#. translators: %s - singular post type name.
+#: inc/class-helpers.php:122
+msgid "View %s"
+msgstr ""
+
+#. translators: %s - plural post type name.
+#: inc/class-helpers.php:125
+msgid "Search %s"
+msgstr ""
+
+#. translators: %s - plural post type name.
+#: inc/class-helpers.php:127
+msgid "Parent %s:"
+msgstr ""
+
+#. translators: %s - plural post type name (lowercased).
+#: inc/class-helpers.php:129
+msgid "No %s found."
+msgstr ""
+
+#. translators: %s - plural post type name (lowercased).
+#: inc/class-helpers.php:131
+msgid "No %s found in trash."
+msgstr ""
+
+#. translators: %s - singular post type name.
+#: inc/class-helpers.php:133
+msgctxt "Overrides the “Featured Image” phrase for this post type. Added in 4.3"
+msgid "%s Featured Image"
+msgstr ""
+
+#: inc/class-helpers.php:134
+msgctxt "Overrides the “Set featured image” phrase for this post type. Added in 4.3"
+msgid "Set featured image"
+msgstr ""
+
+#: inc/class-helpers.php:135
+msgctxt "Overrides the “Remove featured image” phrase for this post type. Added in 4.3"
+msgid "Remove featured image"
+msgstr ""
+
+#: inc/class-helpers.php:136
+msgctxt "Overrides the “Use as featured image” phrase for this post type. Added in 4.3"
+msgid "Use as featured image"
+msgstr ""
+
+#. translators: %s - plural post type name.
+#: inc/class-helpers.php:138
+msgctxt "The post type archive label used in nav menus. Default “Post Archives”. Added in 4.4"
+msgid "%s archives"
+msgstr ""
+
+#. translators: %s - singular post type name (lowercased).
+#: inc/class-helpers.php:140
+msgctxt "Overrides the “Insert into post”/”Insert into page” phrase (used when inserting media into a post). Added in 4.4"
+msgid "Insert into %s"
+msgstr ""
+
+#. translators: %s - singular post type name (lowercased).
+#: inc/class-helpers.php:142
+msgctxt "Overrides the “Uploaded to this post”/”Uploaded to this page” phrase (used when viewing media attached to a post). Added in 4.4"
+msgid "Uploaded to this %s"
+msgstr ""
+
+#. translators: %s - plural post type name (lowercased).
+#: inc/class-helpers.php:144
+msgctxt "Screen reader text for the filter links heading on the post type listing screen. Default “Filter posts list”/”Filter pages list”. Added in 4.4"
+msgid "Filter %s list"
+msgstr ""
+
+#. translators: %s - plural post type name.
+#: inc/class-helpers.php:146
+msgctxt "Screen reader text for the pagination heading on the post type listing screen. Default “Posts list navigation”/”Pages list navigation”. Added in 4.4"
+msgid "%s list navigation"
+msgstr ""
+
+#. translators: %s - plural post type name.
+#: inc/class-helpers.php:148
+msgctxt "Screen reader text for the items list heading on the post type listing screen. Default “Posts list”/”Pages list”. Added in 4.4"
+msgid "%s list"
+msgstr ""
+
+#: inc/class-products.php:43, inc/modules/location/admin/meta-boxes/class-location-holidays-meta-box.php:335
+msgid "From"
+msgstr ""
+
+#: inc/class-products.php:379
+msgid "Add"
+msgstr ""
+
+#: inc/class-products.php:385
+msgid "Select"
+msgstr ""
+
+#: inc/class-products.php:393
+msgid "Out of Stock"
+msgstr ""
+
+#: inc/class-products.php:466, inc/modules/order-reminders/class-order-reminders.php:631
+msgid "Update"
+msgstr ""
+
+#: inc/class-products.php:488, inc/modules/order-reminders/class-order-reminders.php:650, inc/modules/location/templates/zones/delivery-zones-modal-add-existing.php:86, inc/modules/location/templates/zones/delivery-zones-modal-add-update.php:105
+msgid "Cancel"
+msgstr ""
+
+#: inc/class-products.php:852
+msgid "Description"
+msgstr ""
+
+#: inc/class-settings.php:85, inc/class-settings.php:109, inc/vendor/iconic-core/class-core-settings.php:915
+msgid "Settings"
+msgstr ""
+
+#: inc/class-settings.php:108
+msgid "Orderable Settings"
+msgstr ""
+
+#: inc/class-settings.php:149, inc/vendor/iconic-core/class-core-settings.php:397
+msgid "Dashboard"
+msgstr ""
+
+#: inc/class-settings.php:154
+msgid "Style"
+msgstr ""
+
+#: inc/class-settings.php:162, inc/vendor/iconic-core/class-core-settings.php:349
+msgid "Getting Started"
+msgstr ""
+
+#. translators: %1$s - opening anchor tag, %2$s - closing anchor tag.
+#: inc/class-settings.php:164
+msgid "Below you will find a playlist of useful \"getting started\" videos for Orderable. If you need any help getting things set up, please %1$sreach out to our support team%2$s."
+msgstr ""
+
+#: inc/class-settings.php:179
+msgid "General"
+msgstr ""
+
+#: inc/class-settings.php:185
+msgid "Brand Color"
+msgstr ""
+
+#: inc/class-settings.php:186
+msgid "Select an accent color to be used for buttons and other elements."
+msgstr ""
+
+#: inc/class-settings.php:192
+msgid "Button Style"
+msgstr ""
+
+#: inc/class-settings.php:193
+msgid "Choose a button style which suits your theme."
+msgstr ""
+
+#: inc/class-settings.php:197
+msgid "Rounded"
+msgstr ""
+
+#: inc/class-settings.php:198
+msgid "Square"
+msgstr ""
+
+#: inc/class-settings.php:207
+msgid "Product Cards"
+msgstr ""
+
+#: inc/class-settings.php:213
+msgid "Product Title Size (px)"
+msgstr ""
+
+#: inc/class-settings.php:214
+msgid "Set the product title font size in pixels."
+msgstr ""
+
+#: inc/class-settings.php:220
+msgid "Product Price Size (px)"
+msgstr ""
+
+#: inc/class-settings.php:221
+msgid "Set the product price font size in pixels."
+msgstr ""
+
+#: inc/class-settings.php:369
+msgid "Installing..."
+msgstr ""
+
+#: inc/class-settings.php:371
+msgid "WooCommerce"
+msgstr ""
+
+#: inc/class-settings.php:384
+msgid "Business Name"
+msgstr ""
+
+#: inc/class-settings.php:391
+msgid "Address line 1"
+msgstr ""
+
+#: inc/class-settings.php:397
+msgid "Address line 2"
+msgstr ""
+
+#: inc/class-settings.php:403
+msgid "City"
+msgstr ""
+
+#: inc/class-settings.php:416
+msgid "Postcode / ZIP"
+msgstr ""
+
+#: inc/class-settings.php:422
+msgid "Business Email"
+msgstr ""
+
+#: inc/class-settings.php:430
+msgid "Please keep me up to date via email on new Orderable training and features"
+msgstr ""
+
+#: inc/class-settings.php:443
+msgid "Which services do you offer?"
+msgstr ""
+
+#: inc/class-settings.php:447, inc/modules/services/class-services.php:115, inc/modules/location/zones/class-location-zones.php:77, inc/modules/location/admin/meta-boxes/class-location-holidays-meta-box.php:377, inc/modules/location/admin/meta-boxes/class-location-store-services-meta-box.php:110, inc/modules/location/admin/meta-boxes/class-location-store-services-meta-box.php:113, inc/modules/location/admin/meta-boxes/class-location-store-services-meta-box.php:307
+msgid "Delivery"
+msgstr ""
+
+#: inc/class-settings.php:448, inc/modules/services/class-services.php:114, inc/modules/location/zones/class-location-zones.php:89, inc/modules/location/admin/meta-boxes/class-location-holidays-meta-box.php:388, inc/modules/location/admin/meta-boxes/class-location-store-services-meta-box.php:127, inc/modules/location/admin/meta-boxes/class-location-store-services-meta-box.php:130, inc/modules/location/admin/meta-boxes/class-location-store-services-meta-box.php:316
+msgid "Pickup"
+msgstr ""
+
+#: inc/class-settings.php:453
+msgid "Which days of the week are you open?"
+msgstr ""
+
+#: inc/class-settings.php:457, inc/modules/timings/class-timings.php:60
+msgid "Monday"
+msgstr ""
+
+#: inc/class-settings.php:458, inc/modules/timings/class-timings.php:61
+msgid "Tuesday"
+msgstr ""
+
+#: inc/class-settings.php:459, inc/modules/timings/class-timings.php:62
+msgid "Wednesday"
+msgstr ""
+
+#: inc/class-settings.php:460, inc/modules/timings/class-timings.php:63
+msgid "Thursday"
+msgstr ""
+
+#: inc/class-settings.php:461, inc/modules/timings/class-timings.php:64
+msgid "Friday"
+msgstr ""
+
+#: inc/class-settings.php:462, inc/modules/timings/class-timings.php:65
+msgid "Saturday"
+msgstr ""
+
+#: inc/class-settings.php:463, inc/modules/timings/class-timings.php:59
+msgid "Sunday"
+msgstr ""
+
+#: inc/class-settings.php:468
+msgid "What are your normal opening hours?"
+msgstr ""
+
+#: inc/class-settings.php:600
+msgid "Local"
+msgstr ""
+
+#: inc/class-settings.php:722
+msgid "From:"
+msgstr ""
+
+#: inc/class-settings.php:738
+msgid "To:"
+msgstr ""
+
+#: inc/class-settings.php:764, inc/class-settings.php:784
+msgid "Visibility"
+msgstr ""
+
+#: inc/class-settings.php:766, inc/class-settings.php:788, inc/modules/receipt-layouts/class-receipt-layouts.php:1094
+msgid "Default"
+msgstr ""
+
+#: inc/class-settings.php:767, inc/class-settings.php:789
+msgid "Hidden"
+msgstr ""
+
+#: inc/class-settings.php:769, inc/class-settings.php:791
+msgid "Choose whether to hide (on the frontend) this category archive and all single product pages within this category. Hiding them is recommended if using this category in the Orderable menu shortcode."
+msgstr ""
+
+#: inc/class-settings.php:895
+msgid "Get Help"
+msgstr ""
+
+#: inc/class-settings.php:899
+msgid "Request Feature"
+msgstr ""
+
+#: inc/class-settings.php:903
+msgid "View Docs"
+msgstr ""
+
+#: inc/class-settings.php:927
+msgid "Set Up Your Location"
+msgstr ""
+
+#: inc/class-settings.php:929
+msgid "Configure your location's opening hours, delivery/pickup schedule, and holidays."
+msgstr ""
+
+#: inc/class-settings.php:930, inc/class-settings.php:946, inc/class-settings.php:961
+msgid "Learn more"
+msgstr ""
+
+#: inc/class-settings.php:943, inc/modules/layouts/class-layouts.php:93, inc/modules/layouts/class-layouts.php:98
+msgid "Product Layouts"
+msgstr ""
+
+#: inc/class-settings.php:945
+msgid "Use the Layout Builder to create a product list based on category. Embed your layout using the shortcode or block."
+msgstr ""
+
+#: inc/class-settings.php:958, inc/modules/live-view/class-live-view.php:300, inc/modules/live-view/class-live-view.php:300
+msgid "Live Order View"
+msgstr ""
+
+#: inc/class-settings.php:960
+msgid "Use the Live Order View to get notified and manage orders in real time."
+msgstr ""
+
+#: inc/class-settings.php:1006, inc/modules/drawer/templates/drawer.php:20
+msgid "Close"
+msgstr ""
+
+#: inc/class-settings.php:1007
+msgid "Next"
+msgstr ""
+
+#: inc/class-settings.php:1008
+msgid "Skip"
+msgstr ""
+
+#: woocommerce/cart/mini-cart.php:123
+msgid "No products in the cart."
+msgstr ""
+
+#: woocommerce/cart/mini-cart.php:48, inc/modules/location/admin/class-location-admin.php:149, inc/modules/location/zones/class-location-zones-admin.php:187, inc/modules/location/templates/zones/time-slot-delivery-zone.php:63
+msgid "Edit"
+msgstr ""
+
+#: woocommerce/cart/mini-cart.php:73
+msgid "Remove this item"
+msgstr ""
+
+#: inc/database/tables/class-location-locations-table.php:248, inc/modules/receipt-layouts/blocks/order-location/build/render.php:18, inc/modules/receipt-layouts/blocks/order-location/src/render.php:18
+msgid "Main Location"
+msgstr ""
+
+#. translators: %1$d - number of points earned when purchasing the product.
+#: inc/integrations/woocommerce-points-and-rewards/class-integration-woocommerce-points-and-rewards.php:281
+msgid "Points: %1$d"
+msgstr ""
+
+#: inc/integrations/woocommerce-points-and-rewards/class-integration-woocommerce-points-and-rewards.php:278
+msgid "Points: up to %1$d"
+msgstr ""
+
+#: inc/modules/addons/class-addons.php:35, inc/modules/addons/class-addons.php:42
+msgid "Product Addons"
+msgstr ""
+
+#: inc/modules/addons/class-addons.php:35
+msgid "Addons"
+msgstr ""
+
+#: inc/modules/addons/class-addons.php:35, inc/modules/custom-order-status/class-custom-order-status.php:35, inc/modules/product-labels/class-product-labels.php:37, inc/modules/table-ordering/class-table-ordering.php:35, inc/modules/timed-products/class-timed-products.php:35
+msgid "Pro"
+msgstr ""
+
+#: inc/modules/checkout/class-checkout.php:34, inc/modules/checkout/class-checkout.php:41
+msgid "Checkout Settings"
+msgstr ""
+
+#: inc/modules/checkout/class-checkout.php:47
+msgid "Enable Custom Checkout"
+msgstr ""
+
+#: inc/modules/checkout/class-checkout.php:48
+msgid "When enabled, your theme's checkout will be replaced by Orderable's optimized checkout experience."
+msgstr ""
+
+#: inc/modules/checkout/class-checkout.php:74
+msgid "Sorry, the date you selected is no longer available. Please choose another."
+msgstr ""
+
+#: inc/modules/custom-order-status/class-custom-order-status.php:35, inc/modules/custom-order-status/class-custom-order-status.php:35, inc/modules/custom-order-status/class-custom-order-status.php:42
+msgid "Order Statuses"
+msgstr ""
+
+#. translators: %s Product title.
+#: inc/modules/drawer/class-drawer-ajax.php:55
+msgid "You can only have 1 %s in your cart."
+msgstr ""
+
+#. translators: 1: product name 2: quantity in stock
+#: inc/modules/drawer/class-drawer-ajax.php:66
+msgid "Sorry, we do not have enough \"%1$s\" in stock to fulfill your order (%2$s available). We apologize for any inconvenience caused."
+msgstr ""
+
+#: inc/modules/drawer/class-drawer-settings.php:79
+msgid "Side Drawer"
+msgstr ""
+
+#: inc/modules/drawer/class-drawer-settings.php:86
+msgid "Mini Cart Settings"
+msgstr ""
+
+#: inc/modules/drawer/class-drawer-settings.php:92
+msgid "Cart Icon Position"
+msgstr ""
+
+#: inc/modules/drawer/class-drawer-settings.php:93
+msgid "Set the position of the mini cart icon when the cart is not empty. Choose \"None\" to disable it."
+msgstr ""
+
+#: inc/modules/drawer/class-drawer-settings.php:96, inc/modules/drawer/class-drawer-settings.php:139
+msgid "None"
+msgstr ""
+
+#: inc/modules/drawer/class-drawer-settings.php:97
+msgid "Bottom Right"
+msgstr ""
+
+#: inc/modules/drawer/class-drawer-settings.php:98
+msgid "Bottom Left"
+msgstr ""
+
+#: inc/modules/drawer/class-drawer-settings.php:99
+msgid "Top Left"
+msgstr ""
+
+#: inc/modules/drawer/class-drawer-settings.php:100
+msgid "Top Right"
+msgstr ""
+
+#: inc/modules/drawer/class-drawer-settings.php:106
+msgid "Fine-Tune Position"
+msgstr ""
+
+#: inc/modules/drawer/class-drawer-settings.php:107
+msgid "Fine-tune the position of the mini cart icon in pixels. These settings will push the cart icon away from the respective side."
+msgstr ""
+
+#: inc/modules/drawer/class-drawer-settings.php:118
+msgid "Quickview Settings"
+msgstr ""
+
+#: inc/modules/drawer/class-drawer-settings.php:119
+msgid "Settings for when products are displayed in the Orderable drawer."
+msgstr ""
+
+#: inc/modules/drawer/class-drawer-settings.php:124
+msgid "Accordion Position"
+msgstr ""
+
+#: inc/modules/drawer/class-drawer-settings.php:125
+msgid "Where should the product information accordion be displayed in the side drawer."
+msgstr ""
+
+#: inc/modules/drawer/class-drawer-settings.php:128
+msgid "Before Product Options"
+msgstr ""
+
+#: inc/modules/drawer/class-drawer-settings.php:129
+msgid "After Product Options"
+msgstr ""
+
+#: inc/modules/drawer/class-drawer-settings.php:135
+msgid "Product Description"
+msgstr ""
+
+#: inc/modules/drawer/class-drawer-settings.php:136
+msgid "Choose which product description to display in the side drawer."
+msgstr ""
+
+#: inc/modules/drawer/class-drawer-settings.php:140
+msgid "Short Description"
+msgstr ""
+
+#: inc/modules/drawer/class-drawer-settings.php:141
+msgid "Full Description"
+msgstr ""
+
+#: inc/modules/drawer/class-drawer-settings.php:179
+msgid "Top (px)"
+msgstr ""
+
+#: inc/modules/drawer/class-drawer-settings.php:185
+msgid "Bottom (px)"
+msgstr ""
+
+#: inc/modules/drawer/class-drawer-settings.php:191
+msgid "Right (px)"
+msgstr ""
+
+#: inc/modules/drawer/class-drawer-settings.php:197
+msgid "Left (px)"
+msgstr ""
+
+#: inc/modules/layouts/class-layouts.php:94
+msgid "Product Layout"
+msgstr ""
+
+#: inc/modules/layouts/class-layouts.php:131
+msgid "Shortcode"
+msgstr ""
+
+#: inc/modules/layouts/class-layouts.php:132
+msgid "PHP Function"
+msgstr ""
+
+#: inc/modules/layouts/class-layouts.php:157
+msgid "Layout Settings"
+msgstr ""
+
+#: inc/modules/layouts/class-layouts.php:166
+msgid "Layout Preview"
+msgstr ""
+
+#: inc/modules/layouts/class-layouts.php:292
+msgid "This preview is for demo purposes and is not interactive."
+msgstr ""
+
+#: inc/modules/layouts/class-layouts.php:572
+msgid "What are Product Layouts?"
+msgstr ""
+
+#: inc/modules/layouts/class-layouts.php:573
+msgid "This is where you can create product layouts and customize their settings. Save your layouts here and reuse them later using the block editor, shortcode (great for page builders), or PHP snippet."
+msgstr ""
+
+#: inc/modules/live-view/class-live-view.php:255
+msgid "Enable Live View"
+msgstr ""
+
+#: inc/modules/live-view/class-live-view.php:260
+msgid "Exit Live View"
+msgstr ""
+
+#: inc/modules/live-view/class-live-view.php:261
+msgid "Unmute"
+msgstr ""
+
+#: inc/modules/live-view/class-live-view.php:261
+msgid "Mute"
+msgstr ""
+
+#: inc/modules/live-view/class-live-view.php:342
+msgid "order_manager"
+msgstr ""
+
+#: inc/modules/live-view/class-live-view.php:342
+msgid "Order Manager"
+msgstr ""
+
+#: inc/modules/location/class-location-single.php:507, inc/modules/location/admin/meta-boxes/class-location-open-hours-meta-box.php:386
+msgid "Closed"
+msgstr ""
+
+#: inc/modules/location/class-location-single.php:513
+msgid "Holiday"
+msgstr ""
+
+#: inc/modules/location/class-location-single.php:575, inc/modules/location/admin/meta-boxes/class-location-store-services-meta-box.php:491
+msgid "All Day"
+msgstr ""
+
+#. translators: 1 - day of the week; 2 - hour; 3 - minute; 4 - period AM or PM
+#: inc/modules/location/class-location-single.php:1222
+msgid "We're closed and not taking orders right now. We'll be taking orders again from %1$s at %2$s:%3$s %4$s"
+msgstr ""
+
+#: inc/modules/notifications/class-notifications.php:31
+msgid "Notifications"
+msgstr ""
+
+#: inc/modules/notifications/class-notifications.php:38
+msgid "Notification Settings"
+msgstr ""
+
+#: inc/modules/notifications/class-notifications.php:44
+msgid "Enable Notifications"
+msgstr ""
+
+#: inc/modules/notifications/class-notifications.php:45
+msgid "Enable SMS/WhatsApp notifications for order statuses."
+msgstr ""
+
+#. translators: Order number.
+#: inc/modules/order-reminders/class-order-reminders.php:238
+msgid "Order Date Reminder (Order #%d)"
+msgstr ""
+
+#: inc/modules/order-reminders/class-order-reminders.php:542, inc/modules/order-reminders/class-order-reminders.php:780
+msgid "Choose your order date"
+msgstr ""
+
+#. translators: %s Service type.
+#: inc/modules/order-reminders/class-order-reminders.php:572, inc/modules/timings/class-timings-checkout.php:66, inc/modules/timings/class-timings-checkout.php:49, inc/modules/checkout/blocks/order-date/class-checkout-order-date-extend-store-api.php:29
+msgid "%s Date"
+msgstr ""
+
+#: inc/modules/order-reminders/class-order-reminders.php:581, inc/modules/timings/class-timings-checkout.php:73, inc/modules/checkout/blocks/order-date/class-checkout-order-date-extend-store-api.php:118
+msgid "Select a date..."
+msgstr ""
+
+#: inc/modules/order-reminders/class-order-reminders.php:583, inc/modules/order-reminders/class-order-reminders.php:614, inc/modules/timings/class-timings-checkout.php:75, inc/modules/timings/class-timings-checkout.php:99, inc/modules/checkout/blocks/order-date/class-checkout-order-date-blocks-integration.php:149, inc/modules/checkout/blocks/order-date/class-checkout-order-date-extend-store-api.php:77, inc/modules/checkout/blocks/order-date/class-checkout-order-date-extend-store-api.php:108
+msgid "As soon as possible"
+msgstr ""
+
+#. translators: %s Service type.
+#. translators: %s - service type label, e.g. "Delivery" or "Pickup".
+#: inc/modules/order-reminders/class-order-reminders.php:602, inc/modules/timings/class-timings-checkout.php:89
+msgid "%s Time"
+msgstr ""
+
+#: inc/modules/order-reminders/class-order-reminders.php:612, inc/modules/timings/class-timings-checkout.php:97, inc/modules/checkout/blocks/order-date/class-checkout-order-date-extend-store-api.php:88
+msgid "Select a time..."
+msgstr ""
+
+#: inc/modules/order-reminders/class-order-reminders.php:678
+msgid "Order Reminders"
+msgstr ""
+
+#: inc/modules/order-reminders/class-order-reminders.php:685
+msgid "Order Date Time Reminder Settings"
+msgstr ""
+
+#: inc/modules/order-reminders/class-order-reminders.php:691
+msgid "Enable Reminders"
+msgstr ""
+
+#: inc/modules/order-reminders/class-order-reminders.php:692
+msgid "Turn on email reminders for customers who have not selected the order date/time during checkout.<br><br>Especially helpful for orders placed with express checkout payment methods like Google Pay, Apple Pay, and PayPal Express checkout."
+msgstr ""
+
+#: inc/modules/order-reminders/class-order-reminders.php:697
+msgid "Reminder Frequency Duration"
+msgstr ""
+
+#: inc/modules/order-reminders/class-order-reminders.php:698
+msgid "Set the frequency for sending automated email reminders to customers."
+msgstr ""
+
+#: inc/modules/order-reminders/class-order-reminders.php:705
+msgid "Maximum Number of Reminders"
+msgstr ""
+
+#: inc/modules/order-reminders/class-order-reminders.php:706
+msgid "Set the maximum number of email reminders sent to each customer."
+msgstr ""
+
+#: inc/modules/order-reminders/class-order-reminders.php:712
+msgid "Email Text"
+msgstr ""
+
+#: inc/modules/order-reminders/class-order-reminders.php:713
+msgid "Customize the content of the email reminder.<br><br>Available placeholders: {SITE_NAME}, {ORDER_ID}, {ORDER_NUMBER}, {ORDER_DATE_TIME}, {CUSTOMER_NAME}, {CUSTOMER_EMAIL}, {CUSTOMER_ADDRESS}, {CUSTOMER_PHONE}, {NOTE}, {CART_ITEMS}, {THANKYOU_URL} "
+msgstr ""
+
+#: inc/modules/order-reminders/class-order-reminders.php:740
+msgid "Minute(s)"
+msgstr ""
+
+#: inc/modules/order-reminders/class-order-reminders.php:741
+msgid "Hour(s)"
+msgstr ""
+
+#: inc/modules/order-reminders/class-order-reminders.php:742
+msgid "Day(s)"
+msgstr ""
+
+#: inc/modules/order-reminders/class-order-reminders.php:784
+msgid "Select a date"
+msgstr ""
+
+#: inc/modules/product-labels/class-product-labels.php:37, inc/modules/product-labels/class-product-labels.php:37, inc/modules/product-labels/class-product-labels.php:44
+msgid "Product Labels"
+msgstr ""
+
+#: inc/modules/receipt-layouts/class-receipt-layouts.php:506
+msgid "Receipt Layouts"
+msgstr ""
+
+#: inc/modules/receipt-layouts/class-receipt-layouts.php:507
+msgid "Receipt Layout"
+msgstr ""
+
+#: inc/modules/receipt-layouts/class-receipt-layouts.php:775
+msgid "Order not found"
+msgstr ""
+
+#: inc/modules/receipt-layouts/class-receipt-layouts.php:848
+msgid "Orderable"
+msgstr ""
+
+#: inc/modules/receipt-layouts/class-receipt-layouts.php:965
+msgid "Orderable Receipt Layouts"
+msgstr ""
+
+#. translators: %s - singular name of the Receipt Layout type.
+#: inc/modules/receipt-layouts/class-receipt-layouts.php:1007
+msgid "Make a duplicate from this %s"
+msgstr ""
+
+#: inc/modules/receipt-layouts/class-receipt-layouts.php:1008
+msgid "Duplicate"
+msgstr ""
+
+#: inc/modules/receipt-layouts/class-receipt-layouts.php:1023
+msgid "It's not possible to duplicate this receipt layout"
+msgstr ""
+
+#. translators: %s - Receipt Layout type.
+#: inc/modules/receipt-layouts/class-receipt-layouts.php:1030
+msgid "No %s to duplicate has been supplied!"
+msgstr ""
+
+#. translators: %1$s: Receipt Layout type; %2$d: Receipt Layout ID
+#: inc/modules/receipt-layouts/class-receipt-layouts.php:1046
+msgid "%1$s creation failed, could not find original post: %2$d"
+msgstr ""
+
+#. translators: %s contains the name of the original post.
+#: inc/modules/receipt-layouts/class-receipt-layouts.php:1055
+msgid "%s (Copy)"
+msgstr ""
+
+#. translators: %s - Receipt Layout type.
+#: inc/modules/receipt-layouts/class-receipt-layouts.php:1067
+msgid "%s creation failed"
+msgstr ""
+
+#: inc/modules/receipt-layouts/class-receipt-layouts.php:1108
+msgid "Print Order"
+msgstr ""
+
+#: inc/modules/receipt-layouts/class-receipt-layouts.php:1362
+msgid "Printing"
+msgstr ""
+
+#: inc/modules/receipt-layouts/class-receipt-layouts.php:1369
+msgid "Printing Settings"
+msgstr ""
+
+#: inc/modules/receipt-layouts/class-receipt-layouts.php:1375
+msgid "Default layout"
+msgstr ""
+
+#: inc/modules/receipt-layouts/class-receipt-layouts.php:1376
+msgid "Select the default receipt layout when printing an order."
+msgstr ""
+
+#: inc/modules/receipt-layouts/class-receipt-layouts.php:1382
+msgid "Default font size"
+msgstr ""
+
+#: inc/modules/receipt-layouts/class-receipt-layouts.php:1383
+msgid "Set the default font size for text across the entire layout."
+msgstr ""
+
+#: inc/modules/receipt-layouts/class-receipt-layouts.php:1389
+msgid "Maximum preview width"
+msgstr ""
+
+#: inc/modules/receipt-layouts/class-receipt-layouts.php:1390
+msgid "Enforces a max width in the editor and in the generated preview."
+msgstr ""
+
+#: inc/modules/receipt-layouts/class-receipt-layouts.php:1401
+msgid "Compatibility"
+msgstr ""
+
+#: inc/modules/receipt-layouts/class-receipt-layouts.php:1407
+msgid "Enable with BizPrint"
+msgstr ""
+
+#: inc/modules/receipt-layouts/class-receipt-layouts.php:1408
+msgid "By default, Receipt Layouts is disabled when BizPrint is enabled. Check this field if you want to run both together."
+msgstr ""
+
+#: inc/modules/receipt-layouts/class-receipt-layouts.php:1499
+msgid "No receipt layouts created"
+msgstr ""
+
+#: inc/modules/receipt-layouts/class-receipt-layouts.php:1507
+msgid "Select..."
+msgstr ""
+
+#: inc/modules/receipt-layouts/class-receipt-layouts.php:1625
+msgid "Point"
+msgstr ""
+
+#: inc/modules/receipt-layouts/class-receipt-layouts.php:1626
+msgid "Pixel"
+msgstr ""
+
+#: inc/modules/receipt-layouts/class-receipt-layouts.php:1627
+msgid "Centimeters"
+msgstr ""
+
+#: inc/modules/receipt-layouts/class-receipt-layouts.php:1628
+msgid "Inches"
+msgstr ""
+
+#: inc/modules/receipt-layouts/class-receipt-layouts.php:1629
+msgid "Millimeters"
+msgstr ""
+
+#: inc/modules/services/class-services-order.php:170
+msgid "Service"
+msgstr ""
+
+#. translators: 1: service name; 2: date label. E.g.: "Pickup Date", "Delivery Date"
+#: inc/modules/services/class-services-order.php:215
+msgctxt "Order date"
+msgid "%1$s %2$s"
+msgstr ""
+
+#. translators: 1: service name; 2: time label. E.g.: "Pickup Time", "Delivery Time"
+#: inc/modules/services/class-services-order.php:217
+msgctxt "Order time"
+msgid "%1$s %2$s"
+msgstr ""
+
+#: inc/modules/services/class-services.php:116
+msgid "Pickups"
+msgstr ""
+
+#: inc/modules/services/class-services.php:117
+msgid "Deliveries"
+msgstr ""
+
+#: inc/modules/table-ordering/class-table-ordering.php:35, inc/modules/table-ordering/class-table-ordering.php:35, inc/modules/table-ordering/class-table-ordering.php:42
+msgid "Table Ordering"
+msgstr ""
+
+#: inc/modules/timed-products/class-timed-products.php:35, inc/modules/timed-products/class-timed-products.php:35, inc/modules/timed-products/class-timed-products.php:42
+msgid "Timed Products"
+msgstr ""
+
+#. translators: %1$s - location name, %2$d - location ID.
+#: inc/modules/timings/class-timings-blocks.php:64
+msgid "%1$s (ID: %2$d)"
+msgstr ""
+
+#: inc/modules/timings/class-timings-checkout.php:55
+msgid "Sorry, there are currently no slots available for %s."
+msgstr ""
+
+#: inc/modules/timings/class-timings-checkout.php:115
+msgid "Please select an order date."
+msgstr ""
+
+#: inc/modules/timings/class-timings-checkout.php:197
+msgid " (As soon as possible)"
+msgstr ""
+
+#: inc/modules/timings/class-timings-order.php:60, inc/modules/timings/class-timings.php:93
+msgid "Today"
+msgstr ""
+
+#: inc/modules/timings/class-timings-order.php:61, inc/modules/timings/class-timings.php:95
+msgid "Tomorrow"
+msgstr ""
+
+#: inc/modules/timings/class-timings-order.php:62
+msgid "Next 7 Days"
+msgstr ""
+
+#: inc/modules/timings/class-timings-order.php:63
+msgid "Next 30 Days"
+msgstr ""
+
+#: inc/modules/timings/class-timings-order.php:64
+msgid "Custom Range"
+msgstr ""
+
+#: inc/modules/timings/class-timings-order.php:65
+msgid "Clear"
+msgstr ""
+
+#: inc/modules/timings/class-timings-order.php:66
+msgid "Apply"
+msgstr ""
+
+#: inc/modules/timings/class-timings-order.php:68
+msgid "Su"
+msgstr ""
+
+#: inc/modules/timings/class-timings-order.php:69
+msgid "Mo"
+msgstr ""
+
+#: inc/modules/timings/class-timings-order.php:70
+msgid "Tu"
+msgstr ""
+
+#: inc/modules/timings/class-timings-order.php:71
+msgid "We"
+msgstr ""
+
+#: inc/modules/timings/class-timings-order.php:72
+msgid "Th"
+msgstr ""
+
+#: inc/modules/timings/class-timings-order.php:73
+msgid "Fr"
+msgstr ""
+
+#: inc/modules/timings/class-timings-order.php:74
+msgid "Sa"
+msgstr ""
+
+#: inc/modules/timings/class-timings-order.php:77
+msgid "January"
+msgstr ""
+
+#: inc/modules/timings/class-timings-order.php:78
+msgid "February"
+msgstr ""
+
+#: inc/modules/timings/class-timings-order.php:79
+msgid "March"
+msgstr ""
+
+#: inc/modules/timings/class-timings-order.php:80
+msgid "April"
+msgstr ""
+
+#: inc/modules/timings/class-timings-order.php:81
+msgid "May"
+msgstr ""
+
+#: inc/modules/timings/class-timings-order.php:82
+msgid "June"
+msgstr ""
+
+#: inc/modules/timings/class-timings-order.php:83
+msgid "July"
+msgstr ""
+
+#: inc/modules/timings/class-timings-order.php:84
+msgid "August"
+msgstr ""
+
+#: inc/modules/timings/class-timings-order.php:85
+msgid "September"
+msgstr ""
+
+#: inc/modules/timings/class-timings-order.php:86
+msgid "October"
+msgstr ""
+
+#: inc/modules/timings/class-timings-order.php:87
+msgid "November"
+msgstr ""
+
+#: inc/modules/timings/class-timings-order.php:88
+msgid "December"
+msgstr ""
+
+#: inc/modules/timings/class-timings-order.php:153, inc/modules/timings/class-timings-order.php:193
+msgid "Date"
+msgstr ""
+
+#: inc/modules/timings/class-timings-order.php:157, inc/modules/timings/class-timings-order.php:197
+msgid "Time"
+msgstr ""
+
+#: inc/modules/timings/class-timings-order.php:161
+msgid "Timestamp"
+msgstr ""
+
+#: inc/modules/timings/class-timings-order.php:176
+msgid "Due Date/Time"
+msgstr ""
+
+#: inc/modules/timings/class-timings-order.php:346
+msgid "Filter by due date"
+msgstr ""
+
+#: inc/modules/timings/class-timings-settings.php:96, inc/modules/location/admin/meta-boxes/class-location-open-hours-meta-box.php:415
+msgid "Max Orders (Day)"
+msgstr ""
+
+#: inc/modules/timings/class-timings-settings.php:133
+msgid "Hours"
+msgstr ""
+
+#: inc/modules/timings/class-timings-settings.php:157
+msgid "Frequency (Mins)"
+msgstr ""
+
+#: inc/modules/timings/class-timings-settings.php:166
+msgid "Lead Time (Mins)"
+msgstr ""
+
+#: inc/modules/timings/class-timings-settings.php:175
+msgid "Max Orders (Slot)"
+msgstr ""
+
+#: inc/modules/timings/class-timings.php:59
+msgid "Sun"
+msgstr ""
+
+#: inc/modules/timings/class-timings.php:60
+msgid "Mon"
+msgstr ""
+
+#: inc/modules/timings/class-timings.php:61
+msgid "Tue"
+msgstr ""
+
+#: inc/modules/timings/class-timings.php:62
+msgid "Wed"
+msgstr ""
+
+#: inc/modules/timings/class-timings.php:63
+msgid "Thu"
+msgstr ""
+
+#: inc/modules/timings/class-timings.php:64
+msgid "Fri"
+msgstr ""
+
+#: inc/modules/timings/class-timings.php:65
+msgid "Sat"
+msgstr ""
+
+#: inc/modules/tip/class-tip.php:31, inc/modules/tip/class-tip.php:38
+msgid "Tip Settings"
+msgstr ""
+
+#: inc/modules/tip/class-tip.php:44
+msgid "Enable Tipping"
+msgstr ""
+
+#: inc/modules/tip/class-tip.php:45
+msgid "Show tipping options at checkout."
+msgstr ""
+
+#: inc/vendor/iconic-core/class-core-settings.php:404
+msgid "License &amp; Account Settings"
+msgstr ""
+
+#: inc/vendor/iconic-core/class-core-settings.php:410
+msgid "License Key"
+msgstr ""
+
+#: inc/vendor/iconic-core/class-core-settings.php:411
+msgid "Activate your license to get the latest updates and support."
+msgstr ""
+
+#: inc/vendor/iconic-core/class-core-settings.php:417
+msgid "Your Account"
+msgstr ""
+
+#: inc/vendor/iconic-core/class-core-settings.php:418
+msgid "Manage all of your Iconic plugins, supscriptions, renewals, and more."
+msgstr ""
+
+#: inc/vendor/iconic-core/class-core-settings.php:429, inc/vendor/iconic-core/class-core-settings.php:435
+msgid "Support"
+msgstr ""
+
+#: inc/vendor/iconic-core/class-core-settings.php:436
+msgid "Get premium support with a valid license."
+msgstr ""
+
+#: inc/vendor/iconic-core/class-core-settings.php:442
+msgid "Documentation"
+msgstr ""
+
+#: inc/vendor/iconic-core/class-core-settings.php:443
+msgid "Read the plugin documentation."
+msgstr ""
+
+#: inc/vendor/iconic-core/class-core-settings.php:780
+msgid "Works well with..."
+msgstr ""
+
+#: inc/vendor/iconic-core/class-core-settings.php:809
+msgid "Buy Plugin"
+msgstr ""
+
+#: inc/vendor/iconic-core/class-core-settings.php:812
+msgid "30 Day Money-Back Guarantee"
+msgstr ""
+
+#: inc/vendor/iconic-core/class-core-settings.php:850
+msgid "Submit Ticket"
+msgstr ""
+
+#: inc/vendor/iconic-core/class-core-settings.php:864
+msgid "Read Documentation"
+msgstr ""
+
+#: inc/vendor/iconic-core/class-core-settings.php:879
+msgid "Manage Your Account"
+msgstr ""
+
+#: inc/vendor/iconic-core/class-core-settings.php:915
+msgid "View settings"
+msgstr ""
+
+#: inc/modules/drawer/templates/drawer.php:24
+msgid "Your Order"
+msgstr ""
+
+#: inc/modules/location/admin/class-location-admin.php:146
+msgid "Add Delivery Zone"
+msgstr ""
+
+#: inc/modules/location/admin/class-location-admin.php:147
+msgid "Update Delivery Zone"
+msgstr ""
+
+#: inc/modules/location/admin/class-location-admin.php:148
+msgid "Delivery Zone"
+msgstr ""
+
+#: inc/modules/location/admin/class-location-admin.php:150, inc/modules/location/templates/zones/time-slot-delivery-zone.php:68
+msgid "Remove"
+msgstr ""
+
+#: inc/modules/location/admin/class-location-admin.php:151
+msgid "Are you sure you want to remove this zone?"
+msgstr ""
+
+#: inc/modules/location/admin/class-location-admin.php:152
+msgid "Are you sure you want to delete this zone?"
+msgstr ""
+
+#: inc/modules/location/admin/class-location-admin.php:153
+msgid "successfully added!"
+msgstr ""
+
+#: inc/modules/location/admin/class-location-admin.php:154
+msgid "successfully updated!"
+msgstr ""
+
+#: inc/modules/location/admin/class-location-admin.php:155
+msgid "successfully removed!"
+msgstr ""
+
+#: inc/modules/location/admin/class-location-admin.php:178, inc/modules/location/admin/class-location-admin.php:179, inc/modules/location/admin/class-location-admin.php:197
+msgid "Location"
+msgstr ""
+
+#: inc/modules/location/admin/class-location-admin.php:192
+msgid "You do not have sufficient permissions to access this page."
+msgstr ""
+
+#: inc/modules/location/admin/class-location-admin.php:214
+msgid "Save Changes"
+msgstr ""
+
+#: inc/modules/location/admin/class-location-admin.php:219
+msgid "Unlock Multi-Location Power with Orderable Pro"
+msgstr ""
+
+#: inc/modules/location/admin/class-location-admin.php:220
+msgid "Manage multiple locations effortlessly with Orderable Pro, perfect for businesses with more than one location. Take control of your delivery and pickup services like never before."
+msgstr ""
+
+#: inc/modules/location/admin/class-location-admin.php:221
+msgid "Upgrade Now"
+msgstr ""
+
+#: inc/modules/location/admin/class-location-admin.php:222
+msgid "or"
+msgstr ""
+
+#: inc/modules/location/admin/class-location-admin.php:222
+msgid "learn more"
+msgstr ""
+
+#: inc/modules/location/zones/class-location-zones-admin.php:44
+msgid "Delivery Zones"
+msgstr ""
+
+#. translators: opening anchor tag, closing anchor tag
+#: inc/modules/location/zones/class-location-zones-admin.php:81
+msgid "All of the delivery zones that you have added to your store locations in Orderable are listed below. To manage them, click %1$shere%2$s."
+msgstr ""
+
+#: inc/modules/location/zones/class-location-zones-admin.php:158
+msgid "Orderable Delivery Zones"
+msgstr ""
+
+#: inc/modules/location/zones/class-location-zones-admin.php:167
+msgid "Zone name"
+msgstr ""
+
+#: inc/modules/location/zones/class-location-zones-admin.php:168
+msgid "Regions(s)"
+msgstr ""
+
+#: inc/modules/location/zones/class-location-zones-admin.php:169, inc/modules/location/zones/class-location-zones-admin.php:195
+msgid "Location(s)"
+msgstr ""
+
+#: inc/modules/location/zones/class-location-zones-admin.php:170
+msgid "Shipping method(s)"
+msgstr ""
+
+#: inc/modules/location/zones/class-location-zones-admin.php:183
+msgid "ID"
+msgstr ""
+
+#: inc/modules/location/zones/class-location-zones-admin.php:184
+msgid "Area name"
+msgstr ""
+
+#: inc/modules/location/zones/class-location-zones-admin.php:188
+msgid "Delete"
+msgstr ""
+
+#: inc/modules/location/zones/class-location-zones-admin.php:191
+msgid "Show more details"
+msgstr ""
+
+#: inc/modules/location/zones/class-location-zones-admin.php:194
+msgid "Postcode(s) / Zip Code(s)"
+msgstr ""
+
+#: inc/modules/location/zones/class-location-zones-admin.php:195
+msgid "N/A"
+msgstr ""
+
+#: inc/modules/location/zones/class-location-zones-admin.php:196
+msgid "Fee"
+msgstr ""
+
+#. translators: zone name
+#: inc/modules/location/zones/class-location-zones-crud-handler.php:77
+msgid "%s succcessfully created!"
+msgstr ""
+
+#. translators: zone name
+#: inc/modules/location/zones/class-location-zones-crud-handler.php:115
+msgid "%s succcessfully added!"
+msgstr ""
+
+#. translators: zone name
+#: inc/modules/location/zones/class-location-zones-crud-handler.php:167
+msgid "%s succcessfully updated!"
+msgstr ""
+
+#: inc/modules/location/zones/class-location-zones-crud-handler.php:243
+msgid "Zone succcessfully deleted!"
+msgstr ""
+
+#: inc/modules/location/zones/class-location-zones-crud-handler.php:284
+msgid "Zone(s) succcessfully removed"
+msgstr ""
+
+#. translators: %s is the service types (delivery/pickup).
+#: inc/modules/location/zones/class-location-zones.php:279
+msgid "Sorry, there are no %s options available. Please ensure that your address has been entered correctly, or contact us if you need any help."
+msgstr ""
+
+#: inc/modules/checkout/blocks/order-date/class-checkout-order-date-extend-store-api.php:131
+msgid "Service date label field"
+msgstr ""
+
+#: inc/modules/checkout/blocks/order-date/class-checkout-order-date-extend-store-api.php:136
+msgid "Service date options."
+msgstr ""
+
+#: inc/modules/layouts/templates/admin/layout-settings-metabox.php:12
+msgid "Categories"
+msgstr ""
+
+#: inc/modules/layouts/templates/admin/layout-settings-metabox.php:14
+msgid "Select which product categories to display in this layout."
+msgstr ""
+
+#: inc/modules/layouts/templates/admin/layout-settings-metabox.php:39
+msgid "Display"
+msgstr ""
+
+#: inc/modules/layouts/templates/admin/layout-settings-metabox.php:41
+msgid "How should the products be displayed?"
+msgstr ""
+
+#: inc/modules/layouts/templates/admin/layout-settings-metabox.php:51
+msgid "Grid"
+msgstr ""
+
+#: inc/modules/layouts/templates/admin/layout-settings-metabox.php:52
+msgid "List"
+msgstr ""
+
+#: inc/modules/layouts/templates/admin/layout-settings-metabox.php:64
+msgid "Sort"
+msgstr ""
+
+#: inc/modules/layouts/templates/admin/layout-settings-metabox.php:66
+msgid "How should the products be sorted?"
+msgstr ""
+
+#: inc/modules/layouts/templates/admin/layout-settings-metabox.php:76
+msgid "Allow sorting on the frontend"
+msgstr ""
+
+#: inc/modules/layouts/templates/admin/layout-settings-metabox.php:78
+msgid "Choose if customers can change how the products are sorted."
+msgstr ""
+
+#: inc/modules/layouts/templates/admin/layout-settings-metabox.php:88
+msgid "Sections"
+msgstr ""
+
+#: inc/modules/layouts/templates/admin/layout-settings-metabox.php:90
+msgid "Separate each category by titles or tabs."
+msgstr ""
+
+#: inc/modules/layouts/templates/admin/layout-settings-metabox.php:100
+msgid "Images"
+msgstr ""
+
+#: inc/modules/layouts/templates/admin/layout-settings-metabox.php:102
+msgid "Should product images be displayed?"
+msgstr ""
+
+#: inc/modules/layouts/templates/admin/layout-settings-metabox.php:121
+msgid "Clickable Card"
+msgstr ""
+
+#: inc/modules/layouts/templates/admin/layout-settings-metabox.php:123
+msgid "Choose what happens when you click the product card."
+msgstr ""
+
+#: inc/modules/layouts/templates/admin/layout-settings-metabox.php:133
+msgid "Nothing"
+msgstr ""
+
+#: inc/modules/layouts/templates/admin/layout-settings-metabox.php:134
+msgid "Add to Cart"
+msgstr ""
+
+#: inc/modules/layouts/templates/admin/layout-settings-metabox.php:135
+msgid "Quick View Product"
+msgstr ""
+
+#: inc/modules/layouts/templates/admin/layout-settings-metabox.php:147
+msgid "Quantity roller"
+msgstr ""
+
+#: inc/modules/layouts/templates/admin/layout-settings-metabox.php:149
+msgid "Allow customers to add products without triggering the side drawer."
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-holidays-meta-box.php:34
+msgid "Holidays"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-holidays-meta-box.php:70
+msgid "Enable default holidays"
+msgstr ""
+
+#. translators: %s - Orderable settings URL.
+#: inc/modules/location/admin/meta-boxes/class-location-holidays-meta-box.php:83
+msgid "You can change the default holidays on the <a href=\"%s\" target=\"_blank\">settings page</a>."
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-holidays-meta-box.php:96, inc/modules/location/admin/meta-boxes/class-location-open-hours-meta-box.php:132, inc/modules/location/admin/meta-boxes/class-location-open-hours-meta-box.php:223
+msgid "Yes"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-holidays-meta-box.php:112
+msgctxt "Order Options"
+msgid "Holidays"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-holidays-meta-box.php:114
+msgid "Days when your location is closed."
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-holidays-meta-box.php:317
+msgid "Add holiday"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-holidays-meta-box.php:350
+msgid "To"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-holidays-meta-box.php:365, inc/modules/location/admin/meta-boxes/class-location-store-services-meta-box.php:36
+msgid "Services"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-holidays-meta-box.php:396
+msgid "Repeat Yearly?"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-open-hours-meta-box.php:34
+msgid "Open Hours"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-open-hours-meta-box.php:106
+msgctxt "Open Hours"
+msgid "Override Default Open Hours"
+msgstr ""
+
+#. translators: %s - Orderable settings URL.
+#: inc/modules/location/admin/meta-boxes/class-location-open-hours-meta-box.php:119
+msgid "Override the default open hours. You can change the default open hours on the <a href=\"%s\" target=\"_blank\">settings page</a>."
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-open-hours-meta-box.php:151
+msgctxt "Open Hours"
+msgid "Open Hours"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-open-hours-meta-box.php:154
+msgid "The days and hours your location is open. Leave \"Max Orders\" empty for no limit"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-open-hours-meta-box.php:199
+msgctxt "Open Hours"
+msgid "Timezone"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-open-hours-meta-box.php:213
+msgctxt "Open Hours"
+msgid "Restrict Orders to Open Hours"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-open-hours-meta-box.php:215
+msgctxt "Open Hours"
+msgid "Only allow orders during your opening hours. Customers attempting to order outside these times will see a message at checkout showing when you reopen."
+msgstr ""
+
+#. translators: %1$s - site timezone; %2$s - WordPress settings page URL.
+#: inc/modules/location/admin/meta-boxes/class-location-open-hours-meta-box.php:255
+msgid "Your site's current timezone is <code>%1$s</code>. You can edit the timezone on the <a href=\"%2$s\" target=\"_blank\">settings page</a>."
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-open-hours-meta-box.php:413, inc/modules/location/admin/meta-boxes/class-location-open-hours-meta-box.php:434
+msgid "Open Hours (From)"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-open-hours-meta-box.php:414, inc/modules/location/admin/meta-boxes/class-location-open-hours-meta-box.php:438
+msgid "Open Hours (To)"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-order-options-meta-box.php:32
+msgid "Order Options"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-order-options-meta-box.php:74
+msgctxt "Order Options"
+msgid "As Soon As Possible"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-order-options-meta-box.php:76
+msgid "Allow customers to request delivery \"ASAP\"."
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-order-options-meta-box.php:84, inc/modules/location/admin/meta-boxes/class-location-order-options-meta-box.php:96
+msgid "On delivery date"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-order-options-meta-box.php:99
+msgid "Allow \"ASAP\" as an option when choosing delivery date"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-order-options-meta-box.php:118
+msgctxt "Order Options"
+msgid "Lead Time"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-order-options-meta-box.php:120
+msgid "How long do you need to prepare the order? Leave blank or \"0\" for same day."
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-order-options-meta-box.php:139
+msgctxt "Order Options"
+msgid "Preorder Days"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-order-options-meta-box.php:141
+msgid "How many days do you want to offer delivery/pickup? Leave blank or \"0\" for same day. This setting should be at least the same as, or higher than, \"Lead Time\"."
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-order-options-meta-box.php:158
+msgctxt "Order Options"
+msgid "Delivery Days Calculation Method"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-order-options-meta-box.php:160
+msgid "Calculate Lead time and Preorder Days based on all days of the week, open days, service days or weekdays."
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-order-options-meta-box.php:165
+msgid "See documentation"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-order-options-meta-box.php:172
+msgid "Service Days"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-order-options-meta-box.php:175
+msgid "Open Days"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-order-options-meta-box.php:178
+msgid "Weekdays Only"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-order-options-meta-box.php:181
+msgid "All Days"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-order-options-meta-box.php:264
+msgid "Minutes (Pro)"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-order-options-meta-box.php:269
+msgid "Hours (Pro)"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-order-options-meta-box.php:274, inc/modules/location/admin/meta-boxes/class-location-store-services-meta-box.php:448
+msgid "Days"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-store-address-meta-box.php:32
+msgid "Address"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-store-address-meta-box.php:91
+msgctxt "Location Address"
+msgid "Address Line 1"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-store-address-meta-box.php:106
+msgctxt "Location Address"
+msgid "Address Line 2"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-store-address-meta-box.php:121
+msgctxt "Location Address"
+msgid "City"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-store-address-meta-box.php:136
+msgctxt "Location Address"
+msgid "Country / State"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-store-address-meta-box.php:152
+msgctxt "Location Address"
+msgid "Postcode / ZIP"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-store-services-meta-box.php:98
+msgctxt "Location Services"
+msgid "Enable Services"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-store-services-meta-box.php:101
+msgid "Which services does this location offer?"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-store-services-meta-box.php:145
+msgctxt "Location Services"
+msgid "Service Hours"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-store-services-meta-box.php:147
+msgid "Set Service Hours and Delivery Zones for your Delivery service."
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-store-services-meta-box.php:153
+msgid "The days and hours where you offer delivery/pickup services."
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-store-services-meta-box.php:297
+msgid "Please select services available for this location."
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-store-services-meta-box.php:329, inc/modules/location/admin/meta-boxes/class-location-store-services-meta-box.php:342
+msgid "Add service hours"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-store-services-meta-box.php:381
+msgid "Same as delivery service hours"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-store-services-meta-box.php:454
+msgid "Select \"Open Hours\" first"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-store-services-meta-box.php:477
+msgid "Period"
+msgstr ""
+
+#: inc/modules/location/admin/meta-boxes/class-location-store-services-meta-box.php:497
+msgid "Time Slots"
+msgstr ""
+
+#: inc/modules/location/templates/zones/delivery-zones-modal-add-existing.php:21
+msgid "Select Delivery Zone(s)"
+msgstr ""
+
+#: inc/modules/location/templates/zones/delivery-zones-modal-add-existing.php:41
+msgid "Search Zones..."
+msgstr ""
+
+#: inc/modules/location/templates/zones/delivery-zones-modal-add-existing.php:74
+msgid "There are no existing delivery zones available."
+msgstr ""
+
+#: inc/modules/location/templates/zones/delivery-zones-modal-add-existing.php:77, inc/modules/location/templates/zones/time-slot-delivery-zone-actions.php:24
+msgid "Add New Delivery Zone"
+msgstr ""
+
+#: inc/modules/location/templates/zones/delivery-zones-modal-add-existing.php:96
+msgid "Add Existing Zone(s)"
+msgstr ""
+
+#: inc/modules/location/templates/zones/delivery-zones-modal-add-update.php:29
+msgid "Use Postcode / Zip Code"
+msgstr ""
+
+#: inc/modules/location/templates/zones/delivery-zones-modal-add-update.php:34
+msgid "Draw Zone"
+msgstr ""
+
+#: inc/modules/location/templates/zones/delivery-zones-modal-add-update.php:51
+msgid "Postcodes / Zip Codes*"
+msgstr ""
+
+#: inc/modules/location/templates/zones/delivery-zones-modal-add-update.php:58
+msgid "e.g. SW1A 2AA, SW1A*, 90210, 90210...99000"
+msgstr ""
+
+#: inc/modules/location/templates/zones/delivery-zones-modal-add-update.php:61
+msgid "Please enter at least one valid postcode / zip code."
+msgstr ""
+
+#: inc/modules/location/templates/zones/delivery-zones-modal-add-update.php:66
+msgid "Area Name*"
+msgstr ""
+
+#: inc/modules/location/templates/zones/delivery-zones-modal-add-update.php:74
+msgid "e.g. City Centre"
+msgstr ""
+
+#: inc/modules/location/templates/zones/delivery-zones-modal-add-update.php:77
+msgid "Please enter a valid zone name."
+msgstr ""
+
+#: inc/modules/location/templates/zones/delivery-zones-modal-add-update.php:82
+msgid "Delivery Fee"
+msgstr ""
+
+#: inc/modules/location/templates/zones/time-slot-delivery-zone-actions.php:19
+msgid "Use Existing Zone(s)"
+msgstr ""
+
+#. translators: delivery zone row index
+#: inc/modules/location/templates/zones/time-slot-delivery-zone.php:46
+msgid "Delivery Zone %d"
+msgstr ""
+
+#: inc/modules/location/templates/zones/time-slot-no-delivery-zones.php:21
+msgid "No delivery zones have been added for these service hours. This slot will be available to all delivery zones that match the customer's address."
+msgstr ""
+
+#: inc/modules/receipt-layouts/blocks/customer-name/build/render.php:27, inc/modules/receipt-layouts/blocks/customer-name/src/render.php:27
+msgid "Customer name: "
+msgstr ""
+
+#: inc/modules/receipt-layouts/blocks/order-location/build/render.php:20, inc/modules/receipt-layouts/blocks/order-location/src/render.php:20
+msgid "Location:"
+msgstr ""
+
+#: inc/modules/receipt-layouts/blocks/order-number/build/render.php:17, inc/modules/receipt-layouts/blocks/order-number/src/render.php:17
+msgid "Order Number #"
+msgstr ""
+
+#: inc/modules/receipt-layouts/blocks/order-payment-method/build/render.php:17, inc/modules/receipt-layouts/blocks/order-payment-method/src/render.php:17
+msgid "Payment method: "
+msgstr ""
+
+#. translators: %s - Delivery label
+#: inc/modules/receipt-layouts/blocks/order-service-date-time/build/render.php:21, inc/modules/receipt-layouts/blocks/order-service-date-time/build/render.php:30, inc/modules/receipt-layouts/blocks/order-service-date-time/src/render.php:21, inc/modules/receipt-layouts/blocks/order-service-date-time/src/render.php:30
+msgid "%s Date:"
+msgstr ""
+
+#. translators: %s - Pickup label
+#: inc/modules/receipt-layouts/blocks/order-service-date-time/build/render.php:23, inc/modules/receipt-layouts/blocks/order-service-date-time/build/render.php:32, inc/modules/receipt-layouts/blocks/order-service-date-time/src/render.php:23, inc/modules/receipt-layouts/blocks/order-service-date-time/src/render.php:32
+msgid "%s Time:"
+msgstr ""
+
+#: inc/modules/receipt-layouts/blocks/order-service-type/build/render.php:23, inc/modules/receipt-layouts/blocks/order-service-type/src/render.php:23
+msgid "Order Type:"
+msgstr ""
+
+#: inc/modules/receipt-layouts/blocks/order-table/build/render.php:27, inc/modules/receipt-layouts/blocks/order-table/src/render.php:27
+msgid "Table #"
+msgstr ""
+
+#: inc/modules/receipt-layouts/blocks/order-total-items/build/render.php:17, inc/modules/receipt-layouts/blocks/order-total-items/src/render.php:17
+msgid "Total items: "
+msgstr ""
+
+#: inc/modules/receipt-layouts/blocks/order-totals/build/render.php:17, inc/modules/receipt-layouts/blocks/order-totals/build/render.php:60, inc/modules/receipt-layouts/blocks/order-totals/src/render.php:17, inc/modules/receipt-layouts/blocks/order-totals/src/render.php:60
+msgid "Totals:"
+msgstr ""

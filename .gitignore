@@ -1,0 +1,47 @@
+# ===== WordPress =====
+wordpress/wp-config.php
+wordpress/wp-config-*.php
+wordpress/wp-content/uploads/ast-block-templates-json/
+wordpress/wp-content/uploads/astra-sites/
+wordpress/wp-content/uploads/kadence_starter_templates/
+wordpress/wp-content/uploads/wc-logs/
+wordpress/wp-content/uploads/woocommerce_uploads/
+wordpress/wp-content/uploads/ai-builder/
+wordpress/wp-content/uploads/**/*.log
+wordpress/wp-content/uploads/**/*.sql
+wordpress/wp-content/uploads/**/*.zip
+wordpress/wp-content/uploads/**/*.bak
+wordpress/wp-content/uploads/**/*.env
+wordpress/wp-content/uploads/**/wp-config*
+wordpress/wp-content/upgrade/
+wordpress/wp-content/cache/
+wordpress/wp-content/wpvividbackups/
+wordpress/wp-content/wpvivid_staging/
+wordpress/wp-content/wpvivid_uploads/
+wordpress/wp-content/ai1wm-backups/
+wordpress/IMAGENES CAMBIO DE CALIDAD DE HD/
+wordpress/_preview/
+
+# ===== Migración y temporales =====
+/migracion/
+/winscp/
+/_backup/
+/_backup_cline/
+/_temp/
+*.bin
+*.zip
+*.log
+winscp*.txt
+upload-one.sh
+filelist.txt
+upload-done.txt
+upload-fail.txt
+zip-done.txt
+test.html
+makezips.php
+/wordpress_db_export.sql
+
+# ===== Sistema =====
+**/error_log
+**/.DS_Store
+Thumbs.db
