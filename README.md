@@ -4,6 +4,8 @@ Tienda de joyas y accesorios hecha con **WordPress + WooCommerce** para Perú (P
 
 Repositorio público: <https://github.com/60509512-lab/nayzis-prive-shop>
 
+Sitio en vivo: <https://niceprivateshop.42web.io>
+
 ## Contenido del repositorio
 
 - `wordpress/` — instalación de WordPress (tema Astra, WooCommerce y el plugin propio `nayza-store`).
